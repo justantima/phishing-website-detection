@@ -1,0 +1,24 @@
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Dataset files (download separately)
+data/raw/*
+data/processed/*
+
+# Trained models
+models/*.joblib
+models/*.pkl
+
+# Keep the model required by the application
+!models/extra_trees_model.joblib
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
