@@ -5,6 +5,16 @@
 
 [Open PhishGuard — Live Application](https://pj956indpz4ycpmgpogqxd.streamlit.app)
 
+## 📸 Application Screenshots
+
+### 1. PhishGuard Homepage
+![PhishGuard Homepage](screenshots/homepage.png)
+
+### 2. Legitimate Website Detection
+![Legitimate Website Result](screenshots/legitimate_result.png)
+
+### 3. Phishing Website Detection
+![Phishing Website Result](screenshots/phishing_result.png)
 
 PhishGuard is a machine-learning-based web application that analyzes website URLs and predicts whether they exhibit characteristics associated with phishing websites.
 
